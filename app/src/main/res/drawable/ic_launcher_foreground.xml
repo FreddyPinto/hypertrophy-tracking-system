@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer cyan ring accent inside safe zone -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.35"
+        android:strokeWidth="2.5"
+        android:pathData="M54,22 A32,32 0 1,0 54,86 A32,32 0 1,0 54,22 Z" />
+    <!-- Bold Electric Volt Dumbbell / Hypertrophy Barbell Glyph -->
+    <path
+        android:fillColor="#C8FF2E"
+        android:pathData="M29,43 L34,43 C35.1,43 36,43.9 36,45 L36,63 C36,64.1 35.1,65 34,65 L29,65 C27.9,65 27,64.1 27,63 L27,45 C27,43.9 27.9,43 29,43 Z M38,37 L44,37 C45.1,37 46,37.9 46,39 L46,69 C46,70.1 45.1,71 44,71 L38,71 C36.9,71 36,70.1 36,69 L36,39 C36,37.9 36.9,37 38,37 Z M46,50.5 L62,50.5 L62,57.5 L46,57.5 Z M64,37 L70,37 C71.1,37 72,37.9 72,39 L72,69 C72,70.1 71.1,71 70,71 L64,71 C62.9,71 62,70.1 62,69 L62,39 C62,37.9 62.9,37 64,37 Z M74,43 L79,43 C80.1,43 81,43.9 81,45 L81,63 C81,64.1 80.1,65 79,65 L74,65 C72.9,65 72,64.1 72,63 L72,45 C72,43.9 72.9,43 74,43 Z" />
+    <!-- Upward progression chevron above bar -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,31 L61,39 L57.5,39 L54,35 L50.5,39 L47,39 Z" />
+</vector>

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Hypertrophy 12W</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_log">Training Log</string>
+    <string name="tab_guide">Guide</string>
+    <string name="tab_profile">Profile</string>
+    <string name="cd_start_workout">Start guided workout</string>
+    <string name="cd_open_youtube">Open warm-up video in YouTube</string>
+    <string name="cd_edit_log">Edit exercise log</string>
+    <string name="cd_add_measurement">Log body measurement</string>
+    <string name="cd_export_data">Export workout and body measurement backup</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_close_workout">Close workout session</string>
+    <string name="cd_decrement">Decrease value</string>
+    <string name="cd_increment">Increase value</string>
+    <string name="cd_delete_entry">Delete entry</string>
+</resources>

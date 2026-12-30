@@ -1,0 +1,6 @@
+{
+  "name": "Hypertrophy 12W",
+  "description": "12-Week Calisthenics & Weighted Backpack Hypertrophy tracker with guided live workouts, rest timers, double progression, body measurements, and nutrition targets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
