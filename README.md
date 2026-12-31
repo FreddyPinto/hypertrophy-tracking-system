@@ -106,4 +106,4 @@ app/src/main/java/com/example/
 
 ## License
 
-No license has been declared for this repository.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full license text.
